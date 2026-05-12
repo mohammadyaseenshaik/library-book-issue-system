@@ -1,0 +1,145 @@
+.page-shell {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #000000;
+  padding: 12px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-frame {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.page-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.page-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.compact-panel {
+  border: 1px solid #000000;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #ffffff;
+}
+
+.compact-panel h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+.compact-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.compact-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.compact-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px 12px;
+  max-width: 720px;
+}
+
+.compact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.compact-field input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.compact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+.compact-table thead th {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 2px solid #000000;
+  font-size: 13px;
+}
+
+.compact-table tbody td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #000000;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.compact-table .actions-cell {
+  white-space: nowrap;
+}
+
+.compact-table button {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+button {
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+  padding: 6px 10px;
+  font: inherit;
+}
+
+input {
+  padding: 5px 6px;
+  border: 1px solid #000000;
+  font: inherit;
+}
+
+.toast {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  background: #000000;
+  color: #ffffff;
+  padding: 8px 10px;
+  border: 1px solid #000000;
+  font-size: 13px;
+}
+
+.muted-note {
+  margin: 0;
+  font-size: 12px;
+}
+
+.error-text {
+  color: #000000;
+  border: 1px solid #000000;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
